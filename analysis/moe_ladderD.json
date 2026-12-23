@@ -1,0 +1,39 @@
+{
+  "moe_text_qwen_olmo": {
+    "pooled": {
+      "est": 0.5204,
+      "lo": 0.5153,
+      "hi": 0.5253
+    },
+    "n_words": 293082,
+    "gsm8k": 0.5003,
+    "humaneval": 0.4227,
+    "math500": 0.5446
+  },
+  "ladderD_qwen72b": {
+    "n_words": 319336,
+    "r1_vs_qwen": {
+      "est": 0.2551,
+      "lo": 0.249,
+      "hi": 0.2609
+    },
+    "r1_vs_olmo": {
+      "est": 0.2674,
+      "lo": 0.2608,
+      "hi": 0.2738
+    }
+  },
+  "ladderD_llama70b": {
+    "n_words": 302959,
+    "r1_vs_qwen": {
+      "est": 0.3788,
+      "lo": 0.3735,
+      "hi": 0.3839
+    },
+    "r1_vs_olmo": {
+      "est": 0.3685,
+      "lo": 0.3635,
+      "hi": 0.3737
+    }
+  }
+}

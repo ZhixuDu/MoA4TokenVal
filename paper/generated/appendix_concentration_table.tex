@@ -1,0 +1,20 @@
+\begin{table}[!t]
+\centering\small
+\caption{Concentration on Qwen-generated verified references under two cost conventions. Unresolved is the percentage of all native tokens with no matching panel model. Resolved-only columns give FLOP shares for the top 1\% / top 10\% of resolved tokens. All-token columns give the corresponding shares among all tokens after assigning each unresolved position twice the largest model's prediction FLOPs. All entries are percentages.}
+\label{tab:concentration-conventions}
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+Panel & Dataset & Unresolved & Resolved only & All tokens \\
+\midrule
+Qwen & GSM8K & 0.76 & 41.76 / 60.11 & 56.86 / 79.54 \\
+Qwen & MATH-500 & 0.49 & 35.84 / 50.85 & 60.14 / 71.98 \\
+Qwen & HumanEval & 0.14 & 45.18 / 56.72 & 52.94 / 63.66 \\
+OLMo & GSM8K & 2.80 & 14.09 / 41.09 & 17.22 / 68.57 \\
+OLMo & MATH-500 & 2.99 & 15.15 / 44.39 & 16.25 / 69.37 \\
+OLMo & HumanEval & 2.08 & 14.84 / 39.55 & 19.87 / 63.75 \\
+R1 distill & GSM8K & 5.73 & 11.84 / 31.67 & 11.47 / 74.76 \\
+R1 distill & MATH-500 & 4.77 & 11.68 / 26.03 & 13.27 / 71.01 \\
+R1 distill & HumanEval & 3.59 & 9.91 / 31.59 & 15.02 / 67.19 \\
+\bottomrule
+\end{tabular}
+\end{table}

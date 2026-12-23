@@ -1,0 +1,301 @@
+{
+  "survival_by_level": {
+    "1": {
+      "items": 43,
+      "verified": 39,
+      "survival": 0.907
+    },
+    "2": {
+      "items": 90,
+      "verified": 73,
+      "survival": 0.8111
+    },
+    "3": {
+      "items": 105,
+      "verified": 81,
+      "survival": 0.7714
+    },
+    "4": {
+      "items": 128,
+      "verified": 91,
+      "survival": 0.7109
+    },
+    "5": {
+      "items": 134,
+      "verified": 63,
+      "survival": 0.4701
+    }
+  },
+  "h2_by_level": {
+    "qwen72b": {
+      "1": {
+        "n_items": 39,
+        "n_words": 7119,
+        "qwen_olmo": {
+          "est": 0.2959,
+          "lo": 0.2567,
+          "hi": 0.3311
+        },
+        "qwen_falcon": {
+          "est": 0.3135,
+          "lo": 0.2703,
+          "hi": 0.3485
+        },
+        "olmo_falcon": {
+          "est": 0.3785,
+          "lo": 0.3439,
+          "hi": 0.4138
+        }
+      },
+      "2": {
+        "n_items": 75,
+        "n_words": 16416,
+        "qwen_olmo": {
+          "est": 0.2949,
+          "lo": 0.2702,
+          "hi": 0.3182
+        },
+        "qwen_falcon": {
+          "est": 0.3352,
+          "lo": 0.3002,
+          "hi": 0.3655
+        },
+        "olmo_falcon": {
+          "est": 0.4245,
+          "lo": 0.4008,
+          "hi": 0.447
+        }
+      },
+      "3": {
+        "n_items": 84,
+        "n_words": 20664,
+        "qwen_olmo": {
+          "est": 0.3347,
+          "lo": 0.3085,
+          "hi": 0.3632
+        },
+        "qwen_falcon": {
+          "est": 0.3719,
+          "lo": 0.3484,
+          "hi": 0.3956
+        },
+        "olmo_falcon": {
+          "est": 0.4359,
+          "lo": 0.4142,
+          "hi": 0.4573
+        }
+      },
+      "4": {
+        "n_items": 102,
+        "n_words": 28036,
+        "qwen_olmo": {
+          "est": 0.3164,
+          "lo": 0.2963,
+          "hi": 0.3368
+        },
+        "qwen_falcon": {
+          "est": 0.3512,
+          "lo": 0.3303,
+          "hi": 0.3703
+        },
+        "olmo_falcon": {
+          "est": 0.423,
+          "lo": 0.4033,
+          "hi": 0.4428
+        }
+      },
+      "5": {
+        "n_items": 75,
+        "n_words": 25219,
+        "qwen_olmo": {
+          "est": 0.3572,
+          "lo": 0.338,
+          "hi": 0.3749
+        },
+        "qwen_falcon": {
+          "est": 0.3736,
+          "lo": 0.3472,
+          "hi": 0.398
+        },
+        "olmo_falcon": {
+          "est": 0.4482,
+          "lo": 0.4286,
+          "hi": 0.466
+        }
+      },
+      "levels_1_3": {
+        "n_items": 198,
+        "n_words": 44199,
+        "qwen_olmo": {
+          "est": 0.3154,
+          "lo": 0.2974,
+          "hi": 0.3321
+        },
+        "qwen_falcon": {
+          "est": 0.3514,
+          "lo": 0.332,
+          "hi": 0.3686
+        },
+        "olmo_falcon": {
+          "est": 0.4234,
+          "lo": 0.4084,
+          "hi": 0.438
+        }
+      },
+      "levels_4_5": {
+        "n_items": 177,
+        "n_words": 53255,
+        "qwen_olmo": {
+          "est": 0.3367,
+          "lo": 0.3214,
+          "hi": 0.351
+        },
+        "qwen_falcon": {
+          "est": 0.3626,
+          "lo": 0.3452,
+          "hi": 0.379
+        },
+        "olmo_falcon": {
+          "est": 0.4355,
+          "lo": 0.4223,
+          "hi": 0.4489
+        }
+      }
+    },
+    "llama70b": {
+      "1": {
+        "n_items": 39,
+        "n_words": 6712,
+        "qwen_olmo": {
+          "est": 0.4516,
+          "lo": 0.4183,
+          "hi": 0.4819
+        },
+        "qwen_falcon": {
+          "est": 0.5092,
+          "lo": 0.4701,
+          "hi": 0.5455
+        },
+        "olmo_falcon": {
+          "est": 0.4871,
+          "lo": 0.4581,
+          "hi": 0.5156
+        }
+      },
+      "2": {
+        "n_items": 74,
+        "n_words": 15506,
+        "qwen_olmo": {
+          "est": 0.474,
+          "lo": 0.4526,
+          "hi": 0.4922
+        },
+        "qwen_falcon": {
+          "est": 0.5292,
+          "lo": 0.5075,
+          "hi": 0.5485
+        },
+        "olmo_falcon": {
+          "est": 0.4675,
+          "lo": 0.4398,
+          "hi": 0.494
+        }
+      },
+      "3": {
+        "n_items": 84,
+        "n_words": 19436,
+        "qwen_olmo": {
+          "est": 0.4509,
+          "lo": 0.4296,
+          "hi": 0.4722
+        },
+        "qwen_falcon": {
+          "est": 0.5182,
+          "lo": 0.5003,
+          "hi": 0.5349
+        },
+        "olmo_falcon": {
+          "est": 0.4789,
+          "lo": 0.4587,
+          "hi": 0.4994
+        }
+      },
+      "4": {
+        "n_items": 95,
+        "n_words": 25139,
+        "qwen_olmo": {
+          "est": 0.4644,
+          "lo": 0.4471,
+          "hi": 0.4814
+        },
+        "qwen_falcon": {
+          "est": 0.5164,
+          "lo": 0.4986,
+          "hi": 0.5325
+        },
+        "olmo_falcon": {
+          "est": 0.5058,
+          "lo": 0.4912,
+          "hi": 0.5203
+        }
+      },
+      "5": {
+        "n_items": 71,
+        "n_words": 23561,
+        "qwen_olmo": {
+          "est": 0.4631,
+          "lo": 0.4466,
+          "hi": 0.48
+        },
+        "qwen_falcon": {
+          "est": 0.537,
+          "lo": 0.5214,
+          "hi": 0.5524
+        },
+        "olmo_falcon": {
+          "est": 0.4931,
+          "lo": 0.4776,
+          "hi": 0.5092
+        }
+      },
+      "levels_1_3": {
+        "n_items": 197,
+        "n_words": 41654,
+        "qwen_olmo": {
+          "est": 0.4596,
+          "lo": 0.446,
+          "hi": 0.4733
+        },
+        "qwen_falcon": {
+          "est": 0.5208,
+          "lo": 0.5081,
+          "hi": 0.5337
+        },
+        "olmo_falcon": {
+          "est": 0.4761,
+          "lo": 0.462,
+          "hi": 0.4902
+        }
+      },
+      "levels_4_5": {
+        "n_items": 166,
+        "n_words": 48700,
+        "qwen_olmo": {
+          "est": 0.4639,
+          "lo": 0.4518,
+          "hi": 0.4758
+        },
+        "qwen_falcon": {
+          "est": 0.5268,
+          "lo": 0.5151,
+          "hi": 0.5376
+        },
+        "olmo_falcon": {
+          "est": 0.4996,
+          "lo": 0.4892,
+          "hi": 0.5096
+        }
+      }
+    }
+  }
+}

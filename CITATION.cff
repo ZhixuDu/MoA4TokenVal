@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "What Does a Token Cost? A Mixture-of-Agents Measurement of Sufficient Per-Token Compute"
+authors:
+  - family-names: Du
+    given-names: Zhixu
+  - family-names: Han
+    given-names: Weijia
+  - family-names: Li
+    given-names: Hai (Helen)
+  - family-names: Chen
+    given-names: Yiran
+license: MIT
+url: "https://zhixudu.github.io/projects/token-cost/"
+preferred-citation:
+  type: conference-paper
+  title: "What Does a Token Cost? A Mixture-of-Agents Measurement of Sufficient Per-Token Compute"
+  authors:
+    - family-names: Du
+      given-names: Zhixu
+    - family-names: Han
+      given-names: Weijia
+    - family-names: Li
+      given-names: Hai (Helen)
+    - family-names: Chen
+      given-names: Yiran
+  collection-title: "International Conference on Learning Representations (ICLR)"
+  year: 2027
+  identifiers:
+    - type: other
+      value: "arXiv:2610.02491"
+  url: "https://arxiv.org/abs/2610.02491"

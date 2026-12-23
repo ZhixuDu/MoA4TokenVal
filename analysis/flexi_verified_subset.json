@@ -1,0 +1,18 @@
+{
+  "add_verified": {
+    "n_words": 3762,
+    "n_items": 68,
+    "raw": 0.4391,
+    "est": 0.273,
+    "lo": 0.2473,
+    "hi": 0.3005
+  },
+  "add_unverified": {
+    "n_words": 1359,
+    "n_items": 32,
+    "raw": 0.4809,
+    "est": 0.3318,
+    "lo": 0.2775,
+    "hi": 0.3975
+  }
+}

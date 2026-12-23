@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "pilot_only": false,
+  "pilot_items": 0,
+  "batch_size": 32,
+  "datasets": [
+    "math500"
+  ],
+  "policies": [
+    "target",
+    "small",
+    "route_0.5",
+    "route_0.8",
+    "route_0.95",
+    "route_0.99",
+    "route_map",
+    "spec_fixed_16",
+    "spec_dynamic_0.4",
+    "spec_map"
+  ],
+  "revisions": {
+    "qwen72b": "495f39366efef23836d0cfae4fbe635880d2be31",
+    "qwen0.5b": "7ae557604adf67be50417f59c2c2f167def9a775"
+  },
+  "output_caps": {
+    "gsm8k": 512,
+    "math500": 1024
+  },
+  "routing_batch_schedule": "Flush deferred target requests after at most 16 small-model steps; same scheduler for all gates.",
+  "reference": "Fresh greedy Qwen-72B output, regardless of answer correctness.",
+  "sources": {
+    "src/live_allocation.py": "9f0bc5a3f43714c977f80b551c8afd6c5ccfd736e5f9b8cf1aa7fd49088c11dd",
+    "src/allocation_engine.py": "3500c549b2c618c4ff0f5b185ac1855e8690f1fb7dd5803ddf251430366d890e",
+    "src/architecture_flops.py": "3461a59ffdfb3c97e8bade0c374d61dcaac1c69ab25dde8af02691fedb86fb0c"
+  }
+}

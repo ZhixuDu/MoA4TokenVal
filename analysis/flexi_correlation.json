@@ -1,0 +1,110 @@
+{
+  "copy": {
+    "n_words": 24770,
+    "n_items": 100,
+    "raw_qwen": 0.1102,
+    "partial_qwen": {
+      "est": 0.0615,
+      "lo": 0.0461,
+      "hi": 0.0775
+    },
+    "raw_olmo": 0.1108,
+    "partial_olmo": {
+      "est": 0.0621,
+      "lo": 0.0464,
+      "hi": 0.0781
+    }
+  },
+  "continue": {
+    "n_words": 7755,
+    "n_items": 100,
+    "raw_qwen": 0.3167,
+    "partial_qwen": {
+      "est": 0.277,
+      "lo": 0.17,
+      "hi": 0.3609
+    },
+    "raw_olmo": 0.2997,
+    "partial_olmo": {
+      "est": 0.2669,
+      "lo": 0.1643,
+      "hi": 0.3504
+    }
+  },
+  "summarize": {
+    "n_words": 3840,
+    "n_items": 100,
+    "raw_qwen": 0.2917,
+    "partial_qwen": {
+      "est": 0.2829,
+      "lo": 0.2555,
+      "hi": 0.3097
+    },
+    "raw_olmo": 0.3019,
+    "partial_olmo": {
+      "est": 0.2943,
+      "lo": 0.2685,
+      "hi": 0.3192
+    }
+  },
+  "repeat": {
+    "n_words": 3864,
+    "n_items": 100,
+    "raw_qwen": 0.5642,
+    "partial_qwen": {
+      "est": 0.1299,
+      "lo": 0.1215,
+      "hi": 0.1397
+    },
+    "raw_olmo": 0.4928,
+    "partial_olmo": {
+      "est": 0.1197,
+      "lo": 0.1112,
+      "hi": 0.1293
+    }
+  },
+  "add": {
+    "n_words": 5121,
+    "n_items": 100,
+    "raw_qwen": 0.4502,
+    "partial_qwen": {
+      "est": 0.2891,
+      "lo": 0.2627,
+      "hi": 0.3164
+    },
+    "raw_olmo": 0.4445,
+    "partial_olmo": {
+      "est": 0.2911,
+      "lo": 0.2652,
+      "hi": 0.318
+    }
+  },
+  "product": {
+    "n_words": 7533,
+    "n_items": 100,
+    "raw_qwen": 0.5274,
+    "partial_qwen": {
+      "est": 0.4054,
+      "lo": 0.3834,
+      "hi": 0.4272
+    },
+    "raw_olmo": 0.5052,
+    "partial_olmo": {
+      "est": 0.3888,
+      "lo": 0.3657,
+      "hi": 0.4125
+    }
+  },
+  "POOLED_WITHIN_SPLIT": {
+    "qwen": {
+      "est": 0.209,
+      "lo": 0.1707,
+      "hi": 0.2521
+    },
+    "olmo": {
+      "est": 0.2125,
+      "lo": 0.1749,
+      "hi": 0.2548
+    }
+  }
+}

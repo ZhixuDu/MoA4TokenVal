@@ -1,0 +1,14 @@
+\begin{table}[!t]
+\centering\small
+\caption{Model families share a reproduction ordering. Partial Spearman correlations of aligned word-level reproduction indices, pooled across GSM8K, MATH-500, and HumanEval, controlling for generator surprisal, probe surprisal, and position. Columns distinguish reference generators. Values are estimates $\pm$ one item-bootstrap SD.}
+\label{tab:agreement-summary}
+\begin{tabular}{lcc}
+\toprule
+Model families & Qwen references & Llama references \\
+\midrule
+Qwen2.5 / OLMo-2 & $0.322 \pm 0.003$ & $0.417 \pm 0.003$ \\
+Qwen2.5 / Falcon3 & $0.380 \pm 0.003$ & $0.475 \pm 0.003$ \\
+OLMo-2 / Falcon3 & $0.398 \pm 0.003$ & $0.447 \pm 0.003$ \\
+\bottomrule
+\end{tabular}
+\end{table}

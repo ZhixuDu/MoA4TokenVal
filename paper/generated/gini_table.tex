@@ -1,0 +1,15 @@
+\begin{table}[!t]
+\centering\small
+\caption{Gini coefficients of architecture-derived prediction FLOPs among resolved tokens; parentheses give unresolved-token percentages among all tokens. These values exclude the imputed costs used in Figure~\ref{fig:concentration}.}
+\label{tab:gini}
+\begin{tabular}{llccc}
+\toprule
+Text & Panel & GSM8K & MATH-500 & HumanEval \\
+\midrule
+Qwen & Qwen & 0.547 (0.76\%) & 0.451 (0.49\%) & 0.514 (0.14\%) \\
+Qwen & Olmo & 0.330 (2.80\%) & 0.365 (2.99\%) & 0.316 (2.08\%) \\
+Llama & Qwen & 0.543 (4.15\%) & 0.547 (4.76\%) & 0.243 (0.73\%) \\
+Llama & Olmo & 0.385 (5.29\%) & 0.467 (8.72\%) & 0.218 (1.42\%) \\
+\bottomrule
+\end{tabular}
+\end{table}

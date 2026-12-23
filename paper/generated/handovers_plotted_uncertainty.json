@@ -1,0 +1,149 @@
+[
+  {
+    "model": "qwen0.5b",
+    "x": 1.0,
+    "estimate_pp": -0.09,
+    "sd_pp": 0.19320039712241935,
+    "record_id": "length_qwen0.5b_1"
+  },
+  {
+    "model": "qwen0.5b",
+    "x": 2.0,
+    "estimate_pp": -0.16999999999999998,
+    "sd_pp": 0.21680504948544335,
+    "record_id": "length_qwen0.5b_2"
+  },
+  {
+    "model": "qwen0.5b",
+    "x": 4.0,
+    "estimate_pp": -0.3,
+    "sd_pp": 0.23507147706286402,
+    "record_id": "length_qwen0.5b_4"
+  },
+  {
+    "model": "qwen0.5b",
+    "x": 8.0,
+    "estimate_pp": -0.86,
+    "sd_pp": 0.25908992365944583,
+    "record_id": "length_qwen0.5b_8"
+  },
+  {
+    "model": "qwen0.5b",
+    "x": 16.0,
+    "estimate_pp": -2.19,
+    "sd_pp": 0.30186541082080665,
+    "record_id": "length_qwen0.5b_16"
+  },
+  {
+    "model": "qwen0.5b",
+    "x": 32.0,
+    "estimate_pp": -4.53,
+    "sd_pp": 0.3886669952343022,
+    "record_id": "length_qwen0.5b_32"
+  },
+  {
+    "model": "qwen0.5b",
+    "x": 64.0,
+    "estimate_pp": -9.44,
+    "sd_pp": 0.49570897828052873,
+    "record_id": "length_qwen0.5b_64"
+  },
+  {
+    "model": "qwen1.5b",
+    "x": 1.0,
+    "estimate_pp": -0.3,
+    "sd_pp": 0.16253012570861383,
+    "record_id": "length_qwen1.5b_1"
+  },
+  {
+    "model": "qwen1.5b",
+    "x": 2.0,
+    "estimate_pp": -0.27,
+    "sd_pp": 0.17567878818934415,
+    "record_id": "length_qwen1.5b_2"
+  },
+  {
+    "model": "qwen1.5b",
+    "x": 4.0,
+    "estimate_pp": -0.16999999999999998,
+    "sd_pp": 0.19245042197407997,
+    "record_id": "length_qwen1.5b_4"
+  },
+  {
+    "model": "qwen1.5b",
+    "x": 8.0,
+    "estimate_pp": -0.7100000000000001,
+    "sd_pp": 0.20694100740654414,
+    "record_id": "length_qwen1.5b_8"
+  },
+  {
+    "model": "qwen1.5b",
+    "x": 16.0,
+    "estimate_pp": -1.37,
+    "sd_pp": 0.2613065662839466,
+    "record_id": "length_qwen1.5b_16"
+  },
+  {
+    "model": "qwen1.5b",
+    "x": 32.0,
+    "estimate_pp": -2.4299999999999997,
+    "sd_pp": 0.3039917382204031,
+    "record_id": "length_qwen1.5b_32"
+  },
+  {
+    "model": "qwen1.5b",
+    "x": 64.0,
+    "estimate_pp": -4.68,
+    "sd_pp": 0.38890786478383077,
+    "record_id": "length_qwen1.5b_64"
+  },
+  {
+    "model": "qwen7b",
+    "x": 1.0,
+    "estimate_pp": -0.06,
+    "sd_pp": 0.1495680623181405,
+    "record_id": "length_qwen7b_1"
+  },
+  {
+    "model": "qwen7b",
+    "x": 2.0,
+    "estimate_pp": -0.04,
+    "sd_pp": 0.1603095450336467,
+    "record_id": "length_qwen7b_2"
+  },
+  {
+    "model": "qwen7b",
+    "x": 4.0,
+    "estimate_pp": -0.0,
+    "sd_pp": 0.17780851277636725,
+    "record_id": "length_qwen7b_4"
+  },
+  {
+    "model": "qwen7b",
+    "x": 8.0,
+    "estimate_pp": -0.18,
+    "sd_pp": 0.18944378902585346,
+    "record_id": "length_qwen7b_8"
+  },
+  {
+    "model": "qwen7b",
+    "x": 16.0,
+    "estimate_pp": -0.22,
+    "sd_pp": 0.21021295078071195,
+    "record_id": "length_qwen7b_16"
+  },
+  {
+    "model": "qwen7b",
+    "x": 32.0,
+    "estimate_pp": -0.5499999999999999,
+    "sd_pp": 0.23323545209095656,
+    "record_id": "length_qwen7b_32"
+  },
+  {
+    "model": "qwen7b",
+    "x": 64.0,
+    "estimate_pp": -1.5,
+    "sd_pp": 0.2963644563098468,
+    "record_id": "length_qwen7b_64"
+  }
+]

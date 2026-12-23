@@ -1,0 +1,40 @@
+{
+  "qwen72b/preregistered": {
+    "est": 0.3217,
+    "lo": 0.3152,
+    "hi": 0.3278
+  },
+  "qwen72b/full": {
+    "est": 0.2987,
+    "lo": 0.2921,
+    "hi": 0.3051
+  },
+  "qwen72b/full_plus_EL": {
+    "est": 0.2756,
+    "lo": 0.2698,
+    "hi": 0.2813
+  },
+  "qwen72b/EL_predicts_demand": {
+    "qwen": 0.4648,
+    "olmo": 0.3691
+  },
+  "llama70b/preregistered": {
+    "est": 0.4165,
+    "lo": 0.4106,
+    "hi": 0.4225
+  },
+  "llama70b/full": {
+    "est": 0.406,
+    "lo": 0.4001,
+    "hi": 0.4119
+  },
+  "llama70b/full_plus_EL": {
+    "est": 0.409,
+    "lo": 0.4031,
+    "hi": 0.415
+  },
+  "llama70b/EL_predicts_demand": {
+    "qwen": 0.2349,
+    "olmo": 0.3663
+  }
+}

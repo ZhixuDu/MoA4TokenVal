@@ -1,0 +1,162 @@
+{
+  "display": "estimate plus/minus one item-bootstrap SD",
+  "interpretation": "bootstrap standard error under item sampling",
+  "records": [
+    {
+      "record_id": "family_qwen_olmo_ref_qwen72b",
+      "estimate": 0.3217271840699004,
+      "sd": 0.0031968352674687267,
+      "multiplier": 1
+    },
+    {
+      "record_id": "dataset_qwen72b_gsm8k",
+      "estimate": 0.321,
+      "sd": 0.003748354239804236,
+      "multiplier": 1
+    },
+    {
+      "record_id": "dataset_qwen72b_math500",
+      "estimate": 0.3273,
+      "sd": 0.005737641093429759,
+      "multiplier": 1
+    },
+    {
+      "record_id": "dataset_qwen72b_humaneval",
+      "estimate": 0.44,
+      "sd": 0.020907176697658375,
+      "multiplier": 1
+    },
+    {
+      "record_id": "dataset_qwen72b_mbppplus",
+      "estimate": 0.2862,
+      "sd": 0.01786663559128456,
+      "multiplier": 1
+    },
+    {
+      "record_id": "dataset_qwen72b_livecodebench",
+      "estimate": 0.3833,
+      "sd": 0.013535628391364133,
+      "multiplier": 1
+    },
+    {
+      "record_id": "dataset_qwen72b_aime",
+      "estimate": 0.3743,
+      "sd": 0.023286172212538092,
+      "multiplier": 1
+    },
+    {
+      "record_id": "dataset_qwen72b_arc_challenge",
+      "estimate": 0.3627,
+      "sd": 0.0025927785092995734,
+      "multiplier": 1
+    },
+    {
+      "record_id": "dataset_qwen72b_bbh",
+      "estimate": 0.4212,
+      "sd": 0.0016132078682133495,
+      "multiplier": 1
+    },
+    {
+      "record_id": "dataset_qwen72b_mmlu",
+      "estimate": 0.3637,
+      "sd": 0.0007800724362606746,
+      "multiplier": 1
+    },
+    {
+      "record_id": "dataset_qwen72b_mmlu_pro",
+      "estimate": 0.396,
+      "sd": 0.0008992853662777557,
+      "multiplier": 1
+    },
+    {
+      "record_id": "dataset_qwen72b_hellaswag",
+      "estimate": 0.3577,
+      "sd": 0.0008160612177877297,
+      "multiplier": 1
+    },
+    {
+      "record_id": "dataset_qwen72b_nq_open",
+      "estimate": 0.4386,
+      "sd": 0.02198887023554981,
+      "multiplier": 1
+    },
+    {
+      "record_id": "family_qwen_olmo_ref_llama70b",
+      "estimate": 0.4165283188440709,
+      "sd": 0.0030260020953971644,
+      "multiplier": 1
+    },
+    {
+      "record_id": "dataset_llama70b_gsm8k",
+      "estimate": 0.3845,
+      "sd": 0.003446742480839638,
+      "multiplier": 1
+    },
+    {
+      "record_id": "dataset_llama70b_math500",
+      "estimate": 0.4619,
+      "sd": 0.0046202190419372706,
+      "multiplier": 1
+    },
+    {
+      "record_id": "dataset_llama70b_humaneval",
+      "estimate": 0.4737,
+      "sd": 0.01664439312897258,
+      "multiplier": 1
+    },
+    {
+      "record_id": "dataset_llama70b_mbppplus",
+      "estimate": 0.3937,
+      "sd": 0.014517087602794068,
+      "multiplier": 1
+    },
+    {
+      "record_id": "dataset_llama70b_livecodebench",
+      "estimate": 0.3805,
+      "sd": 0.013191324328028138,
+      "multiplier": 1
+    },
+    {
+      "record_id": "dataset_llama70b_aime",
+      "estimate": 0.4424,
+      "sd": 0.01963675658079284,
+      "multiplier": 1
+    },
+    {
+      "record_id": "dataset_llama70b_arc_challenge",
+      "estimate": 0.43,
+      "sd": 0.0022688158853322944,
+      "multiplier": 1
+    },
+    {
+      "record_id": "dataset_llama70b_bbh",
+      "estimate": 0.4718,
+      "sd": 0.001395193973574012,
+      "multiplier": 1
+    },
+    {
+      "record_id": "dataset_llama70b_mmlu",
+      "estimate": 0.4261,
+      "sd": 0.0006874068760308172,
+      "multiplier": 1
+    },
+    {
+      "record_id": "dataset_llama70b_mmlu_pro",
+      "estimate": 0.4495,
+      "sd": 0.0008204428481233439,
+      "multiplier": 1
+    },
+    {
+      "record_id": "dataset_llama70b_hellaswag",
+      "estimate": 0.3905,
+      "sd": 0.0007373400472118214,
+      "multiplier": 1
+    },
+    {
+      "record_id": "dataset_llama70b_nq_open",
+      "estimate": 0.5546,
+      "sd": 0.01623993014519483,
+      "multiplier": 1
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "records": 5000,
+  "policies": 10,
+  "items_per_policy": 500,
+  "same_item_ids_across_policies": true,
+  "phase_accounting_max_abs_error_seconds": 7.105427357601002e-15,
+  "anchor_fit_max_relative_error": 0.021248579356265125,
+  "anchor_fit_is_not_verification_validation": true,
+  "local_gpu_benchmark_used": false
+}

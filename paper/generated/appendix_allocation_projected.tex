@@ -1,0 +1,18 @@
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Policy & Accuracy (\%) & Projected time (s) & Compute (TFLOPs) \\
+\midrule
+0.5B only & $28.20 \pm 2.04$ & $1.84 \pm 0.04$ & $0.67 \pm 0.01$ \\
+72B only & $69.20 \pm 2.11$ & $19.03 \pm 0.38$ & $101.92 \pm 1.87$ \\
+\midrule
+Confidence routing, $\theta=0.5$ & $40.00 \pm 2.25$ & $2.80 \pm 0.06$ & $86.57 \pm 1.90$ \\
+Confidence routing, $\theta=0.8$ & $60.00 \pm 2.21$ & $4.45 \pm 0.10$ & $99.50 \pm 1.85$ \\
+Confidence routing, $\theta=0.95$ & $66.60 \pm 2.21$ & $5.91 \pm 0.13$ & $99.16 \pm 1.84$ \\
+Confidence routing, $\theta=0.99$ & $68.40 \pm 2.14$ & $7.59 \pm 0.18$ & $100.38 \pm 1.89$ \\
+MoA-map routing & $69.60 \pm 2.10$ & $5.12 \pm 0.26$ & $96.71 \pm 1.86$ \\
+\midrule
+Fixed drafting, 16 tokens & $69.00 \pm 2.13$ & $4.98 \pm 0.11$ & $154.30 \pm 3.27$ \\
+Adaptive drafting & $69.00 \pm 2.13$ & $4.69 \pm 0.10$ & $140.52 \pm 2.75$ \\
+MoA-map drafting & $69.40 \pm 2.11$ & $3.99 \pm 0.09$ & $112.07 \pm 2.31$ \\
+\bottomrule
+\end{tabular}

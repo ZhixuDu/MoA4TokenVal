@@ -1,0 +1,29 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+# Large regenerable intermediates (see README, "Regenerating the intermediates")
+data/
+refs/
+pools/
+pools-*/
+tf/
+tf-*/
+cache/
+cache-*/
+audit/
+lengthsweep/
+sustained/
+analysis/word_table*/
+experiments/live-allocation/full/
+experiments/live-allocation/scored-items.jsonl
+experiments/live-allocation/verifier.sqlite
+experiments/live-allocation/verification.lock
+experiments/live-allocation/budget-curves.csv
+experiments/live-allocation/RESULTS.md
+work/
+logs/
+
+# Rendered figures (regenerate with paper/figure_source/*.py)
+paper/figures/

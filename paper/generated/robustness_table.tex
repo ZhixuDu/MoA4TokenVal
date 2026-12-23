@@ -1,0 +1,22 @@
+\begin{table}[!t]
+\centering\footnotesize
+\caption{Sensitivity of cross-family agreement, with bootstrap SDs (standard errors). The frequency/entropy and loss-gap rows extend the primary controls successively. Other rows specify separate controls or populations.}
+\label{tab:robustness}
+\begin{tabular}{lcc}
+\toprule
+Variant & Qwen text & Llama text \\
+\midrule
+Primary controls & $0.322 \pm 0.003$ & $0.417 \pm 0.003$ \\
++ word length and token counts & $0.321 \pm 0.003$ & $0.416 \pm 0.003$ \\
++ frequency and approximate entropy & $0.299 \pm 0.003$ & $0.406 \pm 0.003$ \\
++ both families' loss gaps & $0.276 \pm 0.003$ & $0.409 \pm 0.003$ \\
++ smallest-model surprisals & $0.322 \pm 0.003$ & $0.409 \pm 0.003$ \\
+High-confidence reference words & $0.287 \pm 0.004$ & $0.400 \pm 0.003$ \\
+Top-five criterion & $0.302 \pm 0.008$ & $0.443 \pm 0.006$ \\
+$p\ge0.5$ criterion & $0.355 \pm 0.003$ & $0.451 \pm 0.003$ \\
+Second verified response & $0.328 \pm 0.003$ & $0.409 \pm 0.003$ \\
+Memorization-screened subset & $0.321 \pm 0.003$ & $0.416 \pm 0.003$ \\
+GSM-Symbolic & $0.319 \pm 0.002$ & $0.384 \pm 0.002$ \\
+\bottomrule
+\end{tabular}
+\end{table}

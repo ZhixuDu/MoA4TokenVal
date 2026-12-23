@@ -1,0 +1,117 @@
+{
+  "benchmark_items": {
+    "gsm8k": 1319,
+    "math500": 500,
+    "humaneval": 164,
+    "livecodebench": 219,
+    "nq_open": 3610,
+    "mbppplus": 378,
+    "aime": 30,
+    "arc_challenge": 1172,
+    "bbh": 6511,
+    "mmlu_pro": 12032,
+    "mmlu": 14042,
+    "hellaswag": 10042
+  },
+  "symbolic_items": 5000,
+  "pools": {
+    "gsm8k": {
+      "attempted": 1319,
+      "qwen_verified": 1281,
+      "llama_verified": 1288,
+      "intersection": 1275
+    },
+    "math500": {
+      "attempted": 500,
+      "qwen_verified": 375,
+      "llama_verified": 363,
+      "intersection": 347
+    },
+    "humaneval": {
+      "attempted": 164,
+      "qwen_verified": 144,
+      "llama_verified": 146,
+      "intersection": 136
+    },
+    "livecodebench": {
+      "attempted": 219,
+      "qwen_verified": 108,
+      "llama_verified": 105,
+      "intersection": 84
+    },
+    "nq_open": {
+      "attempted": 3610,
+      "qwen_verified": 1090,
+      "llama_verified": 1355,
+      "intersection": 862
+    },
+    "mbppplus": {
+      "attempted": 378,
+      "qwen_verified": 310,
+      "llama_verified": 294,
+      "intersection": 282
+    },
+    "aime": {
+      "attempted": 30,
+      "qwen_verified": 6,
+      "llama_verified": 9,
+      "intersection": 5
+    },
+    "arc_challenge": {
+      "attempted": 1172,
+      "qwen_verified": 1137,
+      "llama_verified": 1136,
+      "intersection": 1120
+    },
+    "bbh": {
+      "attempted": 6511,
+      "qwen_verified": 5509,
+      "llama_verified": 5647,
+      "intersection": 5355
+    },
+    "mmlu_pro": {
+      "attempted": 12032,
+      "qwen_verified": 8700,
+      "llama_verified": 8803,
+      "intersection": 7853
+    },
+    "mmlu": {
+      "attempted": 14042,
+      "qwen_verified": 12303,
+      "llama_verified": 12260,
+      "intersection": 11611
+    },
+    "hellaswag": {
+      "attempted": 10042,
+      "qwen_verified": 9019,
+      "llama_verified": 8883,
+      "intersection": 8306
+    }
+  },
+  "correlation_pool_check": {
+    "qwen72b": {
+      "generator_verified": {
+        "n_items": 1800,
+        "n_words": 319336,
+        "partial_rho": 0.3217271840699003
+      },
+      "two_generator_intersection": {
+        "n_items": 1758,
+        "n_words": 307850,
+        "partial_rho": 0.31948608248106025
+      }
+    },
+    "llama70b": {
+      "generator_verified": {
+        "n_items": 1797,
+        "n_words": 302959,
+        "partial_rho": 0.4165283188440708
+      },
+      "two_generator_intersection": {
+        "n_items": 1758,
+        "n_words": 293549,
+        "partial_rho": 0.41526728626556464
+      }
+    }
+  }
+}

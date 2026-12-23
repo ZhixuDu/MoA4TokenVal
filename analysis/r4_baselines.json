@@ -1,0 +1,52 @@
+{
+  "qwen72b/calibration_s0_agreement": {
+    "est": 0.2809,
+    "lo": 0.2737,
+    "hi": 0.2881
+  },
+  "qwen72b/frac_nonzero_demand_with_submodal_target": 0.266,
+  "qwen72b/h2_modal_subset": {
+    "n_words": 306490,
+    "est": 0.2866,
+    "lo": 0.2794,
+    "hi": 0.2933
+  },
+  "qwen72b/surface_spearman": {
+    "is_digit": -0.0918,
+    "is_operator": -0.0776,
+    "word_len": 0.1217,
+    "freq": 0.0615,
+    "log_pos": -0.0628
+  },
+  "qwen72b/surface_rank_r2": 0.0247,
+  "llama70b/calibration_s0_agreement": {
+    "est": 0.4483,
+    "lo": 0.4413,
+    "hi": 0.4553
+  },
+  "llama70b/frac_nonzero_demand_with_submodal_target": 0.1763,
+  "llama70b/h2_modal_subset": {
+    "n_words": 290328,
+    "est": 0.4004,
+    "lo": 0.3934,
+    "hi": 0.4068
+  },
+  "llama70b/surface_spearman": {
+    "is_digit": -0.1245,
+    "is_operator": -0.0724,
+    "word_len": 0.1385,
+    "freq": 0.0492,
+    "log_pos": -0.0246
+  },
+  "llama70b/surface_rank_r2": 0.0316,
+  "qwen72b/h2_controlling_ladder_surprisals": {
+    "est": 0.3215,
+    "lo": 0.3154,
+    "hi": 0.3272
+  },
+  "llama70b/h2_controlling_ladder_surprisals": {
+    "est": 0.409,
+    "lo": 0.4034,
+    "hi": 0.4146
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "status": "illustrative_external_profile_projection_not_validated_runtime",
+  "source": "https://qwen.readthedocs.io/en/v2.5/benchmark/speed_benchmark.html",
+  "coefficients": {
+    "small": {
+      "seconds_per_call": 0.003209757663296421,
+      "seconds_per_extra_position": 3.6829154816692285e-05,
+      "one_pair_slopes": [
+        2.3733821044086127e-05,
+        3.360120675387714e-05,
+        3.8055754812768875e-05
+      ]
+    },
+    "target": {
+      "seconds_per_call": 0.031877590054191905,
+      "seconds_per_extra_position": 0.0002855702033089665,
+      "one_pair_slopes": [
+        0.0005224937077335095,
+        0.00019215644776069204,
+        0.00029643765743205745
+      ]
+    }
+  },
+  "formula": "sum_m a_m * calls_m + b_m * (forwarded_m - calls_m)",
+  "bulk_coefficient_assumption": "Transfer marginal long-input request cost to within-call cached positions.",
+  "source_output_tokens": 2048,
+  "reference_hardware": "A100 80GB, target TP4, draft TP1, batch1",
+  "local_profile_used": false,
+  "recorded_backend_replaced": false,
+  "source_sha256": "b36b173f23c53421d84c2145d092d4b5591e0e71bd5c14c3f17b2f196cccc857"
+}
